@@ -1,1 +1,41 @@
-asdasd
+
+####Getting Started
+- [Installation ](#)
+- [Create CRUD](#)
+- [Edit CRUD](#)
+
+####Setting Application
+- [Manage Translation](#)
+- [Manage Social Network](https://github.com/mangopik/sximo5/wiki/2.1-Setting-:-Manage-Social-Login)
+- [Manage Basic Info](https://github.com/mangopik/sximo5/wiki/2.2-Setting-:-Manage-basic-Info)
+- [Manage Users and Groups](#)
+- [Blast Emails](#)
+- [Audit Trails / Log Activities](#)
+
+#### Page CMS
+- [Create New Page](#)
+- [Working with PHP and MySQL on static page](#)
+- [Create your own theme](#)
+- [Embed form on your page](#)
+- [Multilanguage Page content](#)
+
+#### Grid Table
+- [How to format column Grid rows](#)
+- [Modify Grid Column](#)
+
+#### Form
+- [How to disable your input form](#)
+- [Nested select Dropdown](#)
+
+#### Controller
+- [Formating Post Value before insert to database](#)
+- [Default Sort and Order](#)
+- [Entry By table field](#)
+- [Add default filter Search](#)
+
+#### Models
+- [Registering Model](#)
+- [Working with Database Join Tables](#)
+
+#### Troubleshooting
+

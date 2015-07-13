@@ -13,7 +13,7 @@
 - [Audit Trails / Log Activities](#)
 
 #### Page CMS
-- [Create New Page](#)
+- [Create New Page](https://github.com/mangopik/sximo5/wiki/3.1-Create-Static-Page)
 - [Working with PHP and MySQL on static page](#)
 - [Create your own theme](#)
 - [Embed form on your page](#)

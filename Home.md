@@ -15,7 +15,7 @@ Learning
 
 ####Setting Application
 - [Manage Translation](#)
-- [Manage Social Network](#)
+- [Manage Social Network](https://github.com/mangopik/sximo5/wiki/2.1-Setting-:-Manage-Social-Login)
 - [Manage Basic Info](#)
 - [Manage Users and Groups](#)
 - [Blast Emails](#)

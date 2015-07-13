@@ -8,6 +8,24 @@ The generated codes are clean, straightforward and easy-to-customize. SximoBuild
 
 Learning 
 
-Getting Started
+####Getting Started
 - [Installation ](#)
 - [Create CRUD](#)
+- [Edit CRUD](#)
+####Setting Application
+- [Manage Translation](#)
+- [Manage Social Network](#)
+- [Manage Basic Info](#)
+- [Manage Users and Groups](#)
+- [Blast Emails](#)
+- [Audit Trails / Log Activities](#)
+
+#### Page CMS
+- [Manage Translation](#)
+- [Manage Social Network](#)
+- [Manage Basic Info](#)
+- [Manage Users and Groups](#)
+- [Blast Emails](#)
+- [Audit Trails / Log Activities](#)
+
+

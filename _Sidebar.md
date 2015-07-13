@@ -39,3 +39,6 @@
 
 #### Troubleshooting
 
+#### Class & Function 
+- [Registering Model](#)
+- [Working with Database Join Tables](#)

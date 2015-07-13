@@ -22,14 +22,6 @@ Learning
 - [Audit Trails / Log Activities](#)
 
 #### Page CMS
-- [Manage Translation](#)
-- [Manage Social Network](#)
-- [Manage Basic Info](#)
-- [Manage Users and Groups](#)
-- [Blast Emails](#)
-- [Audit Trails / Log Activities](#)
-
-#### Page CMS
 - [Create New Page](#)
 - [Working with PHP and MySQL on static page](#)
 - [Create your own theme](#)
@@ -49,3 +41,10 @@ Learning
 - [Default Sort and Order](#)
 - [Entry By table field](#)
 - [Add default filter Search](#)
+
+#### Models
+- [Registering Model](#)
+- [Working with Database Join Tables](#)
+
+#### Troubleshooting
+

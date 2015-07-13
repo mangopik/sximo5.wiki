@@ -28,7 +28,7 @@
 - [Nested select Dropdown](#)
 
 #### Controller
-- [Structure](#)
+- [Structure](https://github.com/mangopik/sximo5/wiki/6.1-Controller-:-Structure)
 - [Formating Post Value before insert to database](#)
 - [Default Sort and Order](#)
 - [Entry By table field](#)

@@ -7,14 +7,13 @@ You can instantly create web sites that allow users to view, edit, search, add a
 The generated codes are clean, straightforward and easy-to-customize. SximoBuilder can save you tons of time and is suitable for both beginners and experienced develpers alike
 
 Learning 
-
 ####Getting Started
-- [Installation ](#)
-- [Create CRUD](#)
-- [Edit CRUD](#)
+- [Installation ](https://github.com/mangopik/sximo5/wiki/1.1-Installation)
+- [Create CRUD](https://github.com/mangopik/sximo5/wiki/1.2-Create-CRUD)
+- [Edit CRUD](https://github.com/mangopik/sximo5/wiki/1.3-Edit-CRUD)
 
 ####Setting Application
-- [Manage Translation](#)
+- [Manage Translation](https://github.com/mangopik/sximo5/wiki/2.-Setting---Translation)
 - [Manage Social Network](https://github.com/mangopik/sximo5/wiki/2.1-Setting-:-Manage-Social-Login)
 - [Manage Basic Info](https://github.com/mangopik/sximo5/wiki/2.2-Setting-:-Manage-basic-Info)
 - [Manage Users and Groups](#)
@@ -22,14 +21,14 @@ Learning
 - [Audit Trails / Log Activities](#)
 
 #### Page CMS
-- [Create New Page](#)
-- [Working with PHP and MySQL on static page](#)
-- [Create your own theme](#)
-- [Embed form on your page](#)
-- [Multilanguage Page content](#)
+- [Create New Page](https://github.com/mangopik/sximo5/wiki/3.1-Create-Static-Page)
+- [Working with PHP and MySQL on static page](https://github.com/mangopik/sximo5/wiki/3.2-Working-with-PHP-&-MySQL-on-static-page)
+- [Create your own theme](https://github.com/mangopik/sximo5/wiki/3.3-Create-your-own-theme)
+- [Embed form on your page](https://github.com/mangopik/sximo5/wiki/3.4-Embed-form-on-your-page)
+- [Multilanguage Page content](https://github.com/mangopik/sximo5/wiki/4.5-Multilanguage-Page-content)
 
 #### Grid Table
-- [How to format column Grid rows](#)
+- [How to format column Grid rows](https://github.com/mangopik/sximo5/wiki/4.1-Format-Column-Grid-Table)
 - [Modify Grid Column](#)
 
 #### Form
@@ -37,14 +36,19 @@ Learning
 - [Nested select Dropdown](#)
 
 #### Controller
+- [Structure](https://github.com/mangopik/sximo5/wiki/6.1-Controller-:-Structure)
 - [Formating Post Value before insert to database](#)
 - [Default Sort and Order](#)
 - [Entry By table field](#)
 - [Add default filter Search](#)
 
 #### Models
+- [Structure](#)
 - [Registering Model](#)
 - [Working with Database Join Tables](#)
 
 #### Troubleshooting
 
+#### Class & Function 
+- [Registering Model](#)
+- [Working with Database Join Tables](#)

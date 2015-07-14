@@ -14,7 +14,7 @@
 
 #### Page CMS
 - [Create New Page](https://github.com/mangopik/sximo5/wiki/3.1-Create-Static-Page)
-- [Working with PHP and MySQL on static page](#)
+- [Working with PHP and MySQL on static page](https://github.com/mangopik/sximo5/wiki/3.2-Working-with-PHP-&-MySQL-on-static-page)
 - [Create your own theme](#)
 - [Embed form on your page](#)
 - [Multilanguage Page content](#)

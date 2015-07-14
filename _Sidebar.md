@@ -36,11 +36,9 @@
 
 #### Models
 - [Structure](#)
-- [Registering Model](#)
-- [Working with Database Join Tables](#)
+- [Registering Model](https://github.com/mangopik/sximo5/wiki/7.1-Registering-your-model)
 
 #### Troubleshooting
 
 #### Class & Function 
-- [Registering Model](#)
-- [Working with Database Join Tables](#)
+- [Registering Helpers/Library](#)

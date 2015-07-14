@@ -29,10 +29,10 @@
 
 #### Controller
 - [Structure](https://github.com/mangopik/sximo5/wiki/6.1-Controller-:-Structure)
-- [Formating Post Value before insert to database](#)
-- [Default Sort and Order](#)
-- [Entry By table field](#)
-- [Add default filter Search](#)
+- [Formating Post Value before insert to database](https://github.com/mangopik/sximo5/wiki/6.2-Formating-input-post-before-insert-update)
+- [Default Sort and Order](https://github.com/mangopik/sximo5/wiki/6.3-Default-Sort-and-Order)
+- [Entry By table field](https://github.com/mangopik/sximo5/wiki/6.4-Entry-By-Field)
+- [Add default filter Search](https://github.com/mangopik/sximo5/wiki/6.5-Add-default-filter-search)
 
 #### Models
 - [Structure](#)

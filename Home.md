@@ -37,18 +37,19 @@ Learning
 
 #### Controller
 - [Structure](https://github.com/mangopik/sximo5/wiki/6.1-Controller-:-Structure)
-- [Formating Post Value before insert to database](#)
-- [Default Sort and Order](#)
-- [Entry By table field](#)
-- [Add default filter Search](#)
+- [Formating Post Value before insert to database](https://github.com/mangopik/sximo5/wiki/6.2-Formating-input-post-before-insert-update)
+- [Default Sort and Order](https://github.com/mangopik/sximo5/wiki/6.3-Default-Sort-and-Order)
+- [Entry By table field](https://github.com/mangopik/sximo5/wiki/6.4-Entry-By-Field)
+- [Add default filter Search](https://github.com/mangopik/sximo5/wiki/6.5-Add-default-filter-search)
+- [Change view layout template to frontend](https://github.com/mangopik/sximo5/wiki/6.6-Change-view-layout-template-to-frontend)
 
 #### Models
 - [Structure](#)
-- [Registering Model](#)
-- [Working with Database Join Tables](#)
+- [Registering Model](https://github.com/mangopik/sximo5/wiki/7.1-Registering-your-model)
 
 #### Troubleshooting
+- [Can not find module](https://github.com/mangopik/sximo5/wiki/8.1-Can-not-find-module)
+- [The Requested URL login was not found on this server](https://github.com/mangopik/sximo5/wiki/8.2-The-Requested-URL-login-was-not-found-on-this-server)
 
 #### Class & Function 
-- [Registering Model](#)
-- [Working with Database Join Tables](#)
+- [Registering Helpers/Library](https://github.com/mangopik/sximo5/wiki/9.1-Registering-Helpers-Library)

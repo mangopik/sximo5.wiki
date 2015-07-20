@@ -18,6 +18,7 @@
 - [Create your own theme](https://github.com/mangopik/sximo5/wiki/3.3-Create-your-own-theme)
 - [Embed form on your page](https://github.com/mangopik/sximo5/wiki/3.4-Embed-form-on-your-page)
 - [Multilanguage Page content](https://github.com/mangopik/sximo5/wiki/4.5-Multilanguage-Page-content)
+- [Shotcode](https://github.com/mangopik/sximo5/wiki/3.6-Create-Shortcode)
 
 #### Grid Table
 - [How to format column Grid rows](https://github.com/mangopik/sximo5/wiki/4.1-Format-Column-Grid-Table)

@@ -46,3 +46,7 @@
 
 #### Class & Function 
 - [Registering Helpers/Library](https://github.com/mangopik/sximo5/wiki/9.1-Registering-Helpers-Library)
+
+### Premium Extension
+- [Blog](#)
+- [Public Grid](#)

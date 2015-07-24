@@ -49,4 +49,4 @@
 
 ### Premium Extension
 - [Blog](#)
-- [Public Grid](#)
+- [Public Grid](https://github.com/mangopik/sximo5/wiki/10.2--Public-Grid)

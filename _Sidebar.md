@@ -46,6 +46,7 @@
 
 #### Class & Function 
 - [Registering Helpers/Library](https://github.com/mangopik/sximo5/wiki/9.1-Registering-Helpers-Library)
+- [Notification System] (https://github.com/mangopik/sximo5/wiki/9.2-Notification-Function)
 
 ### Premium Extension
 - [Blog](#)

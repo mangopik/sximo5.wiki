@@ -40,6 +40,10 @@
 - [Structure](#)
 - [Registering Model](https://github.com/mangopik/sximo5/wiki/7.1-Registering-your-model)
 
+#### layouts
+- [Popup Modal](#)
+- [Color Theme Skin](#)
+
 #### Troubleshooting
 - [Can not find module](https://github.com/mangopik/sximo5/wiki/8.1-Can-not-find-module)
 - [The Requested URL login was not found on this server](https://github.com/mangopik/sximo5/wiki/8.2-The-Requested-URL-login-was-not-found-on-this-server)

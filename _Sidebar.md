@@ -27,6 +27,7 @@
 #### Form
 - [How to disable your input form](#)
 - [Nested select Dropdown](#)
+- [Change Date format] (https://github.com/mangopik/sximo5/wiki/5.3-Changing-Date-format)
 
 #### Controller
 - [Structure](https://github.com/mangopik/sximo5/wiki/6.1-Controller-:-Structure)

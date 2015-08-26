@@ -36,6 +36,7 @@
 - [Entry By table field](https://github.com/mangopik/sximo5/wiki/6.4-Entry-By-Field)
 - [Add default filter Search](https://github.com/mangopik/sximo5/wiki/6.5-Add-default-filter-search)
 - [Change view layout template to frontend](https://github.com/mangopik/sximo5/wiki/6.6-Change-view-layout-template-to-frontend)
+- [Module Configuration Info] (https://github.com/mangopik/sximo5/wiki/6.7-Module-Configuration-Info)
 
 #### Models
 - [Structure](#)

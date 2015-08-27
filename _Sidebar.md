@@ -57,7 +57,7 @@
 - [Notification System] (https://github.com/mangopik/sximo5/wiki/9.2-Notification-Function)
 
 ### Premium Extension
-- [Blog](#)
+- [Blog](https://github.com/mangopik/sximo5/wiki/10.1-Blog)
 - [Public/Frontend Grid](https://github.com/mangopik/sximo5/wiki/10.2--Public-Grid)
 - [Invoice System](#)
 - [Ticket System](#)

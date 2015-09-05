@@ -5,8 +5,15 @@ Welcome to the sximo5 wiki!
 You can instantly create web sites that allow users to view, edit, search, add and delete records on the web. SximoBuilder is designed for high flexibility, numerous options enable you to generate PHP applications that best suits your needs.
 
 The generated codes are clean, straightforward and easy-to-customize. SximoBuilder can save you tons of time and is suitable for both beginners and experienced develpers alike
-
-Learning 
+####Requirement  	
+    - Apache, nginx, or another compatible web server.
+    - PHP >= 5.5.9 >> Higher
+    - MySQL Database server
+    - OpenSSL PHP Extension
+    - Mbstring PHP Extension
+    - Tokenizer PHP Extension
+    - Module Re_write server
+    - PHP_CURL Module Enable
 ####Getting Started
 - [Installation ](https://github.com/mangopik/sximo5/wiki/1.1-Installation)
 - [Create CRUD](https://github.com/mangopik/sximo5/wiki/1.2-Create-CRUD)

@@ -3,6 +3,7 @@
 - [Installation ](https://github.com/mangopik/sximo5/wiki/1.1-Installation)
 - [Create CRUD](https://github.com/mangopik/sximo5/wiki/1.2-Create-CRUD)
 - [Edit CRUD](https://github.com/mangopik/sximo5/wiki/1.3-Edit-CRUD)
+- [Master Detail CRUD](https://github.com/mangopik/sximo5/wiki/1.4-Working-WIth-Master-Detail)
 
 ####Setting Application
 - [Manage Translation](https://github.com/mangopik/sximo5/wiki/2.-Setting---Translation)
